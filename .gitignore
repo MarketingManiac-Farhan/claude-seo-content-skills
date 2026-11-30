@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*_SEO_Report_*
+*_Content_Calendar_*.xlsx
+*_GSC_Comparison_*.xlsx
+!examples/*.xlsx
