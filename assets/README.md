@@ -1,1 +1,3 @@
-placeholder, replaced by upload
+# Assets
+
+Images for the README. The example data shown is fictional.
