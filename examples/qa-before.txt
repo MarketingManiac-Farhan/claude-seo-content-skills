@@ -1,0 +1,17 @@
+FAIL line 3: title tag is 95 characters (limit 65)
+FAIL line 4: banned (filler): 'delve'
+FAIL line 6: banned (empty_qualifiers): 'fast-paced world'
+FAIL line 6: banned (openers): 'It's no secret'
+FAIL line 6: em dash found
+FAIL line 8: H2 has 14 words (limit 12): 'What Are Veneers and Why Are So Many People Choosing Them Over Crowns Today'
+FAIL line 12: banned (empty_qualifiers): 'It's important to note'
+FAIL line 12: banned (vague_attribution): 'Studies show'
+FAIL line 16: double hyphen found
+FAIL line 18: banned (ai_conclusions): 'In conclusion'
+FAIL draft: average sentence length is 21.1 words (limit 20)
+WARN line 10: long sentence (65 words): 'Veneers are thin shells that are bonded to the front of the teeth by a...'
+WARN draft: likely passive voice in 2 of 8 sentences (25%, aim under 10%; this is a pattern match, check by eye)
+WARN draft: 8 soft words (8.0 per 1,000 words, limit 3): unpack x1, leverage x1, robust x1, crucial x1, essential x1, holistic x1, streamline x1, journey x1
+
+169 words, 8 sentences, average 21.1 words per sentence.
+11 FAIL finding(s). Fix them and run again.

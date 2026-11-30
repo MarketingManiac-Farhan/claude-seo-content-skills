@@ -1,0 +1,90 @@
+{
+  "client": "Copperleaf Dental Studio (fictional)",
+  "month": "2026-12",
+  "topics": [
+    {
+      "title": "Sedation Dentistry: What Actually Happens",
+      "primary_keyword": "sedation dentistry",
+      "secondary_keywords": [
+        "sleep dentistry",
+        "iv sedation dentist",
+        "is sedation dentistry safe"
+      ],
+      "volume": null,
+      "tier": "T3",
+      "intent": "commercial",
+      "funnel": "mid",
+      "cluster": "Nervous patients",
+      "verdict": "CLEAR",
+      "evidence": "The plan first proposed 'sleep dentistry' and the script found nothing. A person saw that 'sedation dentistry' already earns 950 impressions at position 13.0 and that no URL targets it, so the page targets that wording with 'sleep dentistry' as a secondary keyword. Check in Search Console which page ranks for it before writing.",
+      "word_count_target": 1600,
+      "competing_urls": [
+        "https://www.example-competitor-one.example/sedation-dentistry",
+        "https://www.example-competitor-two.example/sedation"
+      ],
+      "angle": "Walks through the appointment hour by hour, which the top results skip",
+      "links_to": [
+        "/nervous-patients/",
+        "/contact/"
+      ],
+      "links_from": [
+        "/nervous-patients/"
+      ],
+      "entities": [
+        "TODO: add verified sources found during research"
+      ],
+      "reader": "Adult who has avoided the dentist for years because of fear",
+      "author": "TODO: practising dentist named by the client",
+      "cta": "Book a no-pressure consultation: /contact/"
+    },
+    {
+      "title": "First Dentist Visit Checklist for Kids",
+      "primary_keyword": "first dentist visit checklist",
+      "secondary_keywords": [
+        "baby first dentist visit",
+        "what to expect at first dental visit"
+      ],
+      "volume": 480,
+      "volume_source": "Keyword tool export, 2026-11, example value",
+      "intent": "informational",
+      "funnel": "top",
+      "cluster": "Family dentistry",
+      "verdict": "CLEAR",
+      "evidence": "no overlapping URL or query found",
+      "word_count_target": 1200,
+      "competing_urls": [],
+      "angle": "Printable checklist plus what the dentist checks at each age",
+      "links_to": [
+        "/contact/"
+      ],
+      "reader": "Parent booking a child's first appointment",
+      "cta": "Book a family appointment: /contact/"
+    },
+    {
+      "title": "Dental Implants Cost: Full Price Breakdown",
+      "primary_keyword": "dental implants cost",
+      "intent": "commercial",
+      "funnel": "bottom",
+      "cluster": "Implants",
+      "tier": "T2",
+      "verdict": "REFRESH",
+      "evidence": "/blog/dental-implants-cost-guide/ already targets it; query dropped from 8.4 to 14.2",
+      "target_url": "https://copperleaf-dental.example/blog/dental-implants-cost-guide/",
+      "angle": "Refresh: add a per-tooth table and financing section"
+    }
+  ],
+  "audit_findings": [
+    {
+      "finding": "'emergency dentist near me' fell from 11.5 to 22.0; its page is /emergency-dentist/",
+      "evidence": "gsc_diff.py At risk list",
+      "action": "Check the page still loads fast and lists opening hours; compare with the top 3",
+      "priority": "High"
+    },
+    {
+      "finding": "'How long do veneers last' has 5,200 impressions at position 6.2 but 1.83% CTR",
+      "evidence": "gsc_diff.py CTR opportunities",
+      "action": "Rewrite title and meta description",
+      "priority": "Medium"
+    }
+  ]
+}
