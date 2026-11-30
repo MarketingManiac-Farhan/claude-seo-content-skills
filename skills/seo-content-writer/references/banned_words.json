@@ -1,1 +1,110 @@
-placeholder, replaced by upload
+{
+  "_about": "Word lists used by content_qa.py. 'hard' entries fail the check. 'soft' entries are allowed in small numbers and reported per 1,000 words. Entries ending in * match any word that starts with that stem (utiliz* matches utilize, utilization). Edit freely, or pass --allow WORD to the script for a niche term (for example 'landscape' on a landscaping site). Hard words are AI-style tics with a plainer alternative almost every time; words with real technical uses (a comprehensive dental exam, holistic dentistry, financial leverage) are soft.",
+  "hard": {
+    "filler": [
+      "delve*",
+      "dive deep",
+      "demystif*",
+      "shed light",
+      "embark*",
+      "tapestry"
+    ],
+    "hollow_intensifiers": [
+      "cutting-edge",
+      "state-of-the-art",
+      "groundbreaking",
+      "transformative",
+      "game-chang*"
+    ],
+    "corporate": [
+      "utiliz*",
+      "utilis*",
+      "synergi*",
+      "ideate",
+      "strategize"
+    ],
+    "empty_qualifiers": [
+      "it's worth noting",
+      "it is worth noting",
+      "it's important to note",
+      "it is important to note",
+      "needless to say",
+      "goes without saying",
+      "at the end of the day",
+      "fast-paced world",
+      "in the digital age",
+      "competitive landscape",
+      "more than ever before"
+    ],
+    "openers": [
+      "as we all know",
+      "as you may know",
+      "it's no secret",
+      "it is no secret",
+      "widely understood",
+      "there's no denying",
+      "there is no denying"
+    ],
+    "vague_attribution": [
+      "studies show",
+      "research suggests",
+      "experts say",
+      "many people believe",
+      "it has been found"
+    ],
+    "ai_conclusions": [
+      "in conclusion",
+      "to summarize",
+      "in summary",
+      "to wrap up",
+      "as we've seen",
+      "as outlined above",
+      "it is clear that"
+    ]
+  },
+  "soft": [
+    "deep dive",
+    "unpack*",
+    "realm",
+    "ecosystem*",
+    "comprehensive",
+    "robust",
+    "holistic",
+    "revolutionary",
+    "paradigm*",
+    "leverag*",
+    "streamlin*",
+    "spearhead*",
+    "facilitat*",
+    "journey",
+    "landscape",
+    "navigate*",
+    "explore*",
+    "uncover*",
+    "crucial",
+    "pivotal",
+    "essential",
+    "seamless*",
+    "intuitive",
+    "user-friendly",
+    "scalable",
+    "agile",
+    "dynamic",
+    "innovative",
+    "ultimately"
+  ],
+  "adverbs": [
+    "very",
+    "really",
+    "extremely",
+    "highly",
+    "incredibly",
+    "basically",
+    "essentially",
+    "actually",
+    "literally",
+    "truly",
+    "simply",
+    "quite"
+  ]
+}
